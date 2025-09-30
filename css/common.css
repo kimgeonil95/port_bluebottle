@@ -1,0 +1,192 @@
+@import url('https://fonts.googleapis.com/css2?family=Playwrite+US+Trad:wght@100..400&display=swap');
+@font-face {
+    font-family: 'Cafe24SsurroundAir';
+    src: url('https://gcore.jsdelivr.net/gh/projectnoonnu/noonfonts_2105_2@1.0/Cafe24SsurroundAir.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+
+
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { font-family: 'Cafe24SsurroundAir', 'Playwrite US Trad', '맑은 고딕', sans-serif; font-size: 20px; color: #000; }
+li { list-style: none; }
+img, video, input { vertical-align: middle; }
+a { text-decoration: none; }
+.inner { width: 1400px; margin: 0 auto; }
+
+
+
+/* intro */
+#intro { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: #01A1DD; z-index: 100; animation: intro2 1s 2.4s forwards; }
+.intro_wrap1 { position: absolute; top: 42%; left: 50%; transform: translate(-50%,-42%); text-align: center; overflow: hidden; }
+.intro_wrap2 { position: absolute; top: 58%; left: 50%; transform: translate(-50%,-58%); text-align: center; overflow: hidden; }
+.intro_logo1 { animation: intro 0.4s linear 0.6s forwards; transform: translateY(-100%);  }
+.intro_logo2 { animation: intro 0.4s linear 1.2s forwards; transform: translateY(-100%); }
+@keyframes intro {
+    0% { transform: translateY(100%); }
+    100% { transform: translateY(0); }
+}
+@keyframes intro2 {
+    0% { transform: translateY(0); }
+    100% { transform: translateY(-100%); }
+}
+html.intro-lock, 
+body.intro-lock {
+    overflow: hidden !important;
+    width: 100%;
+    position: relative;
+}
+
+
+/* header */
+header { padding: 0 40px; display: flex; justify-content: space-between; position: fixed; top: 0; right: 0; width: 100%; height: 80px; line-height: 80px; background: rgba(255, 255, 255, 0.3); backdrop-filter: blur(4px); border-bottom: 1px solid #000;  z-index: 10; }
+.logo { padding-right: 40px; border-right: 1px solid #000; }
+.gnb { display: flex; }
+.gnb>li { margin-right: 40px; display: flex; }
+.gnb>li:last-child { margin-right: 0px; }
+.gnb>li:hover ol { display: block; }
+.gnb>li:hover a { color: #01A1DD; }
+.gnb>li:hover ol li a { color: #01A1DD; }
+.gnb li a { color: #000; }
+.gnb li ol { display: none; }
+.gnb ol>li { display: inline-block; margin: 0 8px 0 15px; font-size: 16px; }
+.icon { display: flex; padding-left: 15px; border-left: 1px solid #000;  }
+.icon>div { margin-left: 25px; cursor: pointer; }
+.m_gnb_icon { display: none; }
+.m_search { display: inline-block; }
+.m_menu { display: inline-block; position: relative; margin-left: 10px; }
+.m_menu p { width: 24px; height: 1px; background: #000; transition: all 0.4s; }
+.m_menu p:first-child { position: absolute; top: -10px; left: 0; }
+.m_menu p:last-child { position: absolute; top: 0; left: 0; }
+
+
+
+
+
+
+/* mobile gnb */
+.m_gnb { background: #fff; width: 100%; height: 100vh; position: fixed; top: 0; left: 0; z-index: 9; display: none;  }
+.m_gnb a { color: #000; }
+.m_gnb ul { margin-top: 200px; }
+.m_gnb ul>li { margin-bottom: 40px; overflow: hidden; }
+.m_gnb ul>li div:first-child { margin-bottom: 16px; padding-left: 40px; font-size: 24px; }
+.m_line { width: 100%; height: 1px; background: #000; }
+.m_sub { margin: 20px 0 0 40px; display: none; overflow: hidden; }
+.m_sub li { margin-bottom: 20px; }
+.m_icon { position: absolute; left: 50%; bottom: 5%; transform: translateX(-50%); }
+.m_icon li { display: inline-block; margin-right: 25px; }
+.m_icon li:last-child { margin-right: 0px; }
+
+
+/* footer */
+footer { height: 450px; display: flex; font-size: 14px; }
+.footer_left { padding: 40px; width: 50%; position: relative; display: flex; flex-direction: column; justify-content: space-between; border-top: 1px solid #000; border-right: 1px solid #000; }
+.footer_left p { line-height: 1.4; }
+.footer_left ul { display: flex; }
+.footer_left ul li { margin-right: 15px; cursor: pointer; }
+.footer_right { padding: 40px; width: 50%; border-top: 1px solid #000; position: relative; display: flex; flex-direction: column; justify-content: space-between; }
+.subs_sns { display: flex; justify-content: space-between; align-items: flex-start; }
+.subs_btn { border: 1px solid #000; width: 90px; height: 36px; line-height: 36px; text-align: center; margin-top: 15px; cursor: pointer; }
+.subs_sns ol { display: flex; }
+.subs_sns ol li { margin-right: 15px; cursor: pointer; line-height: 1; }
+.footer_logo { position: absolute; top: 50%; left: 50%; transform: translate(-50%,-50%); }
+.footer_right p { text-align: right; }
+
+
+
+/* mypage,cart,search */
+.m_c_tit { margin: 200px auto 150px; font-family: 'Playwrite US Trad'; font-weight: 200; font-size: 108px; text-align: center; }
+.login_box { border: 1px solid #000; border-radius: 25px; padding: 40px 60px; width: 500px; margin: 0 auto 200px; }
+.id, .password { padding: 15px 10px; width: 380px; border: 1px solid #000; border-radius: 10px; font-size: 20px; font-family: 'Cafe24SsurroundAir'; outline:none; }
+.id::placeholder { color: #bebebe; font-family: 'Cafe24SsurroundAir'; }
+.password::placeholder { color: #bebebe; font-family: 'Cafe24SsurroundAir'; }
+.id { margin-bottom: 10px; }
+.chk { margin: 20px 0 25px -15px; }
+.checkbox { display: none; }
+.checkbox + label { width: 20px; height: 20px; border: 1px solid #000; display: inline-block; cursor: pointer; vertical-align: middle; user-select: none; }
+.checkbox:checked + label { background: #01A1DD; }
+.checkbox + label + label { font-size: 14px; user-select: none; }
+.login_btn { width: 380px; padding: 14px 0; margin-bottom: 15px; text-align: center; background: #01A1DD; color: #fff; border-radius: 50px; cursor: pointer; }
+.login_box ul { display: flex; justify-content: center; font-size: 14px; }
+.login_box ul li { cursor: pointer; }
+
+.cart_text { margin: 200px auto 315px; text-align: center; }
+.cart_text div { font-size: 60px; margin-bottom: 50px; }
+.cart_text p { font-size: 30px; }
+
+.search_box { display: none; position: fixed; top: 200px; left: 50%; transform: translateX(-50%); z-index: 10; }
+.search_box p { text-align: center; padding: 40px 50px; background: rgba(255, 255, 255, 0.3); backdrop-filter: blur(4px); border: 1px solid #000; }
+.search_input { border: 0px; background: none; outline: none; width: 500px; font-size: 20px; color: #01A1DD; font-family: 'Cafe24SsurroundAir'; }
+.search_input::placeholder { color: #01A1DD; font-family: 'Cafe24SsurroundAir'; }
+.search_box p img { cursor: pointer; }
+
+
+
+/* tablet */
+@media screen and (max-width:1024px) {
+
+    .inner { padding: 0 40px; width: 100%; }
+
+    
+
+    .logo {border-right: 0px solid #000; }
+    .gnb, .icon { display: none; }
+    .m_gnb_icon { display: block; }
+    
+    footer { display: block; }
+    .footer_left { width: 100%; height: 450px; border-right: 0px solid #000; }
+    .footer_right { width: 100%; height: 450px; }
+
+    .search_box p { padding: 20px 30px; }
+    .search_input { width: 400px; }
+
+    .cart_text div { font-size: 48px; margin-bottom: 50px; }
+    .cart_text p { font-size: 24px; }
+
+}
+
+
+/* mobile */
+@media screen and (max-width:768px) {
+
+    header { padding: 0 50px 0 20px; }
+
+    .inner { padding: 0 20px; width: 100%; }
+
+    .intro_wrap1 { top: 35%; left: 50%; transform: translate(-50%,-35%); }
+    .intro_wrap2 { top: 60%; left: 50%; transform: translate(-50%,-60%); }
+
+    .m_gnb ul { margin-top: 120px; }
+    .m_gnb ul li div:first-child { margin-bottom: 16px; padding-left: 20px; font-size: 20px; }
+    .m_sub { margin: 20px 0 0 20px; font-size: 16px; }
+  
+    footer { font-size: 10px; }
+    .footer_left { padding: 20px; height: 300px; }
+    .footer_left ul li { margin-right: 10px; }
+    .footer_right { padding: 20px; height: 300px; }
+    .subs_btn { width: 60px; height: 32px; line-height: 32px; }
+    .subs_sns ol li { margin-right: 10px; }
+
+    .search_input { width: 290px; }
+
+    .m_c_tit { margin: 150px auto 100px; font-size: 54px; } 
+    .login_box { padding: 20px 40px; width: 340px; margin: 0 auto 150px; }
+    .id, .password { padding: 15px 10px; width: 260px; font-size: 20px; }
+
+    .login_btn { width: 260px; }
+
+    .cart_text div { font-size: 24px; margin-bottom: 25px; }
+    .cart_text p { font-size: 16px; }
+
+
+}
+
+@media screen and (max-width:500px) {
+    
+    .search_box { top: 100px; }
+    .search_box p { padding: 20px 10px; }
+    .search_input { width: 140px; font-size: 16px; }
+
+}

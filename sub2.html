@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BLUE BOTTLE COFFEE</title>
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/jquery-3.7.1.min.js"></script>
+    <script src="js/sub.js"></script>
+    <link rel="icon" href="img/logo.ico">
+
+    <!-- AOS애니메이션 CDN -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+     <!-- GSAP 라이브러리 설정 -->
+     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.5/gsap.min.js"></script>
+     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.5/ScrollTrigger.min.js"></script>
+     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.1/ScrollToPlugin.min.js"></script>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo"><a href="index.html"><img src="img/logo.png" alt="블루보틀"></a></div>
+        <ul class="gnb">
+            <li><a href="sub1.html">BRAND</a></li>
+            <li><a href="sub2.html">COFFEE |&nbsp;</a>
+                <ol>
+                    <li><a href="sub2.html">블렌드</a></li>
+                    <li><a href="sub2.html">인스턴트</a></li>
+                    <li><a href="sub2.html">콜드브루</a></li>
+                </ol>
+            </li>
+            <li><a href="sub3.html">DRINKWARE |&nbsp;</a>
+                <ol>
+                    <li><a href="sub3.html">텀블러</a></li>
+                    <li><a href="sub3.html">머그컵</a></li>
+                    <li><a href="sub3.html">유리잔</a></li>
+                </ol>
+            </li>
+            <li><a href="sub4.html">BREW TOOLS</a></li>
+            <li><a href="sub5.html">LIFE STYLE</a></li>
+        </ul>
+        <div class="icon">
+            <div class="search"><img src="img/icon_search.png" alt="검색"></div>
+            <div class="mypage"><a href="mypage.html"><img src="img/icon_mypage.png" alt="마이페이지"></a></div>
+            <div class="cart"><a href="cart.html"><img src="img/icon_cart.png" alt="장바구니"></a></div>
+        </div>
+        <div class="m_gnb_icon">
+            <div class="m_search search"><img src="img/icon_search.png" alt="검색"></div>
+            <div class="m_menu m_menu1 m_menu2">
+                <p></p>
+                <p></p>
+            </div>
+        </div>
+    </header>
+
+   <div class="sub_tit coffeebg">COFFEE</div>
+   <div class="sub2_list">
+
+        <ul>
+            <li>
+                <div class="sub2_left">
+                    <div>블렌드</div>
+                    <p>blend</p>
+                </div>
+                <ol class="sub2_right">
+                    <li>
+                        <ol class="sub2_goods">
+                            <li><img src="img/sub/sub_coffee1.png" alt="블루보틀"></li>
+                            <li class="sub2_text">퍼스트 에스프레소 블렌드</li>
+                            <li class="sub2_text">\30,000</li>
+                        </ol>
+                    </li>
+                    <li>
+                        <ol class="sub2_goods">
+                            <li><img src="img/sub/sub_coffee2.png" alt="블루보틀"></li>
+                            <li class="sub2_text">벨라 도노반</li>
+                            <li class="sub2_text">품절</li>
+                        </ol>
+                    </li>
+                    <li class="sub2_delete">
+                        <ol class="sub2_goods">
+                            <li><img src="img/sub/sub_coffee3.png" alt="블루보틀"></li>
+                            <li class="sub2_text">헤이즈 벨리 에스프레소</li>
+                            <li class="sub2_text">\25,000</li>
+                        </ol>
+                    </li>
+                    <li><img src="img/icon_more.png" alt="블루보틀"></li>
+                </ol>
+            </li>
+        </ul>
+
+        <ul>
+            <li>
+                <div class="sub2_left">
+                    <div>인스턴트</div>
+                    <p>instant</p>
+                </div>
+                <ol class="sub2_right">
+                    <li>
+                        <ol class="sub2_goods">
+                            <li><img src="img/sub/sub_instant1.png" alt="블루보틀"></li>
+                            <li class="sub2_text">크래프트 인스턴트 커피 에스프레소</li>
+                            <li class="sub2_text">\35,000</li>
+                        </ol>
+                    </li>
+                    <li>
+                        <ol class="sub2_goods">
+                            <li><img src="img/sub/sub_instant2.png" alt="블루보틀"></li>
+                            <li class="sub2_text">크래프트 인스턴트 커피 브라이트</li>
+                            <li class="sub2_text">\35,000</li>
+                        </ol>
+                    </li>
+                    <li class="sub2_delete">
+                        <ol class="sub2_goods">
+                            <li><img src="img/sub/sub_instant3.png" alt="블루보틀"></li>
+                            <li class="sub2_text">크래프트 인스턴트 커피 블랜드 놀라</li>
+                            <li class="sub2_text">\17,000</li>
+                        </ol>
+                    </li>
+                    <li><img src="img/icon_more.png" alt="블루보틀"></li>
+                </ol>
+            </li>
+        </ul>
+
+        <ul>
+            <li>
+                <div class="sub2_left">
+                    <div>콜드브루</div>
+                    <p>cold brew</p>
+                </div>
+                <ol class="sub2_right sub2_last">
+                    <li>
+                        <ol class="sub2_goods">
+                            <li><img src="img/sub/sub_coldbrew1.png" alt="블루보틀"></li>
+                            <li class="sub2_text">콜드브루 커피 볼드 6캔 선물 세트</li>
+                            <li class="sub2_text">\37,800</li>
+                        </ol>
+                    </li>
+                    <li>
+                        <ol class="sub2_goods">
+                            <li><img src="img/sub/sub_coldbrew2.png" alt="블루보틀"></li>
+                            <li class="sub2_text">카터 콜드 화이트 16oz 화이트</li>
+                            <li class="sub2_text">\58,000</li>
+                        </ol>
+                    </li>
+                    <li class="sub2_delete">
+                        <ol class="sub2_goods">
+                            <li><img src="img/sub/sub_coldbrew3.png" alt="블루보틀"></li>
+                            <li class="sub2_text">더블월 써모 글라스 세트 (각 350ml)</li>
+                            <li class="sub2_text">\45,000</li>
+                        </ol>
+                    </li>
+                    <li><img src="img/icon_more.png" alt="블루보틀"></li>
+                </ol>
+            </li>
+        </ul>
+
+    </div>
+
+ 
+
+    <footer>
+        <div class="footer_left">
+            <p>상호: 블루보틀커피코리아 유한회사 I 대표자: KARL WILLIAM STROVINK I 개인정보관리책임자: 임홍주<br>
+                사업자등록번호: 155-81-01195 I 사업정보확인 I 통신판매업신고: 2023-서울성동-0715 I 대표번호: 1533-6906<br>
+                이메일: support_kr@bluebottlecoffee.com I 주소: 서울특별시 성동구 아차산로 7(성수동 1가) I 호스팅서비스 제공자: Shopify, Inc.
+            </p>
+            <ul>
+                <li>개인정보 처리방침</li>
+                <li>판매이용약관</li>
+                <li>환불 정책</li>
+            </ul>
+        </div>
+        
+        <div class="footer_right">
+            <div class="subs_sns">
+                <ul>
+                    <li>구독하고 최신 정보를 받아보세요</li>
+                    <li class="subs_btn">구독하기</li>
+                </ul>
+                <ol>
+                    <li>페이스북</li>
+                    <li>인스타그램</li>
+                    <li>유튜브</li>
+                    <li>카카오톡</li>
+                </ol>
+            </div>
+            <div class="footer_logo"><img src="img/logo.png" alt="블루보틀"></div>
+            <p>© 2023 BLUE BOTTLE COFFEE INC., ALL RIGHTS RESERVED</p>
+        </div>
+    </footer>
+
+
+     <!-- mobile -->
+     <div class="m_gnb">
+        <ul>
+            <li>
+                <div><a href="sub1.html">BRAND</a></div>
+                <div  class="m_line"></div>
+            </li>
+            <li>
+                <div class="m_coffee">COFFEE</div>
+                <div  class="m_line"></div>
+                <ol class="m_sub sub_coffee">
+                    <li><a href="sub2.html">블렌드</a></li>
+                    <li><a href="sub2.html">인스턴트</a></li>
+                    <li><a href="sub2.html">콜드브루</a></li>
+                </ol>
+            </li>
+            <li>
+                <div class="m_drink">DRINKWARE</div>
+                <div  class="m_line"></div>
+                <ol class="m_sub sub_drink">
+                    <li><a href="sub3.html">텀블러</a></li>
+                    <li><a href="sub3.html">머그컵</a></li>
+                    <li><a href="sub3.html">유리잔</a></li>
+                </ol>
+            </li>
+            <li>
+                <div><a href="sub4.html">BREW TOOLS</a></div>
+                <div  class="m_line"></div>
+            </li>
+            <li>
+                <div><a href="sub5.html">LIFE STYLE</a></div>
+                <div  class="m_line"></div>
+            </li>
+        </ul>
+        <ol class="m_icon">
+            <li class="m_mypage"><a href="mypage.html"><img src="img/icon_mypage.png" alt="마이페이지"></a></li>
+            <li class="m_cart"><a href="cart.html"><img src="img/icon_cart.png" alt="장바구니"></a></li>
+        </ol>
+    </div>
+
+    <!-- search -->
+    <div class="search_box">
+        <p><input class="search_input" type="text" placeholder="Search">&nbsp;<img src="img/icon_close.png" alt="검색닫기"></p>
+     </div>
+
+</body>
+
+</html>

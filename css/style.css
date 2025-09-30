@@ -1,0 +1,219 @@
+
+
+/* main_visual */
+.main_video { width: 100%; height: 100vh;  overflow: hidden;  }
+.main_video1 { width: 100%; height: 100%; opacity: 0%; position: absolute; top: 0; left: 0; overflow: hidden; }
+.main_video2 { width: 100%; height: 100%; opacity: 0%; position: absolute; top: 0; left: 0; overflow: hidden; }
+.main_video3 { width: 100%; height: 100%; opacity: 0%; position: absolute; top: 0; left: 0; overflow: hidden; }
+.main_video1 video, .main_video2 video, .main_video3 video { width: 100%; height: 100vh; object-fit: cover; }
+.main_circle { display: flex; position: absolute; top: 50%; left: 50%; transform: translate(-50%,-50%); mix-blend-mode: multiply; z-index: 8; }
+.main_circle li { background: #01A1DD; width: 300px; height: 300px; border-radius: 150px; margin-right: 130px; position: relative; transition: all 0.3s; }
+.main_circle li:last-child { margin-right: 0; }
+.main_circle li:hover { background: transparent; cursor: pointer; }
+.main_circle li:hover .main_text { display: block; left: 50%; color: #01A1DD; }
+.main_text { position: absolute; top: 50%; left: 20%; transform: translate(-50%,-50%);  transition: all 0.6s; white-space: nowrap; mix-blend-mode: multiply;  }
+.main_text div:first-child { text-align: right; font-size: 16px; font-family: "Playwrite US Trad";  font-weight: 100; }
+.main_text div:last-child { text-align: right; font-size: 32px; font-family: "Playwrite US Trad"; font-weight: 200; }
+
+
+/* sec01 */
+#sec01 p { width: 100%; height: 100vh; overflow: hidden; }
+#sec01 p img { width: 100%; height: 100vh; object-fit: cover; }
+.sec01_text { position: fixed; top: 50%; left: 50%; transform: translate(-50%,-50%); text-align: left; padding: 40px 0; }
+.sec01_text div { visibility: hidden; width: 0; white-space: nowrap; }
+.sec01_text1 { font-family: "Playwrite US Trad"; font-size: 30px; color: #fff; overflow: hidden; margin-bottom: 100px; transition: all 1.8s linear; }
+.sec01_text2 { font-size: 20px; color: #fff; overflow: hidden; margin-top: 100px; transition: all 1s; }
+
+
+
+/* sec02 */
+#sec02 { position: relative; margin-bottom: 400px; z-index: 1; }
+#sec02 p:nth-child(1) { margin-top: 85%; }
+#sec02 p:nth-child(2) { position: absolute; top: 20%; right: 8%; }
+#sec02 p:nth-child(3) { position: absolute; top: 60%; right: 0;  }
+#sec02 p:nth-child(4) { position: absolute; bottom: -80%; left: 50%; transform: translateX(-50%); width: 300px; }
+#sec02 p video { width: 100%; animation: sec02 3s linear infinite; }
+@keyframes sec02 {
+    0% { transform: translateY(0%); }
+    50% { transform: translateY(-9%); }
+    100% { transform: translateY(0%); }
+}
+.sec02_text { opacity: 0; margin-top: 100px; transform: translateX(3%); transition: all 0.8s; line-height: 1.5; }
+.sec02_text div:first-child { font-family: "Playwrite US Trad"; font-size: 48px; color: #01A1DD; margin-bottom: 50px; }
+
+
+/* sec02.5 */
+.logo_line p { display: inline-block; width: 49.8%; opacity: 30%; margin: 0 auto; }
+.logo_line p img { width: 100%; }
+
+
+/* sec03 */
+#sec03 { margin-top: 600px; margin-bottom: 1100px; }
+.sec03_tit { font-size: 30px; display: flex; }
+.sec03_tit ul { font-size: 72px; color: #01A1DD; position: relative; }
+.sec03_tit ul li { position: absolute; top: -36px; left: 10px; white-space: nowrap; }
+.sec03_content { position: relative; margin-top: 360px; }
+.sec03_content p { position: absolute; top: 50%; left: 50%; transform: translate(-50%,-50%); width: 600px; }
+.sec03_content img { width: 100%; }
+.sec03_addr { position: relative; text-align: right; color: #01A1DD; }
+.sec03_addr li { position: absolute; top: 0; right: 0; background: rgba(255, 255, 255, 0.6); padding: 20px 40px; border: 1px solid #01A1DD; }
+.sec03_tit ul li,
+.sec03_content p,
+.sec03_addr li {
+    opacity: 0;
+    transition: opacity 0.5s ease;
+}
+.sec03_tit ul li.active,
+.sec03_content p.active,
+.sec03_addr li.active {
+    opacity: 1;
+    z-index: 10;
+}
+
+
+
+/* 서브페이지 */
+.sub1_top { margin-top: 260px; margin-bottom: 50px; font-family: "Playwrite US Trad"; font-size: 24px; font-weight: 100; line-height: 150%; }
+.sub1_video { width: 100%;  height: auto;  display: flex; justify-content: flex-end; transition: height 1.2s ease-in-out; }
+.sub1_video video { width: 100%; max-width: 100%; transform-origin: right center; transition: transform 1.2s ease-in-out; }
+.shrink video { transform: scale(0.7); }
+
+.sub1_bottom { display: flex; justify-content: space-between; line-height: 150%; margin-top: -8.5%; border-top: 1px solid #000; }
+.brand { width: 30%; font-size: 36px; padding: 100px 100px 0 260px; border-right: 1px solid #000; position: relative; }
+.brand p { position: static;  white-space: nowrap; }
+.story { width: 70%; }
+.story li { padding: 100px 260px 100px 100px; border-bottom: 1px solid #000; }
+.story li:last-child { border-bottom: 0px; }
+.story li div { font-size: 24px; margin-bottom: 75px; line-height: 150%; }
+.story li p { margin-bottom: 35px; }
+
+.sub_tit { font-family: "Playwrite US Trad"; font-size: 72px; font-weight: 200; margin-top: 80px; padding: 300px 0 100px 40px; color: #fff; text-shadow: 0 0 10px rgba(0, 0, 0, 0.4); }
+.coffeebg { background: url(../img/sub/sub_coffeebg.jpg) no-repeat center; background-size: cover; }
+.drinkwarebg { background: url(../img/sub/sub_drinkwarebg.jpg) no-repeat top; background-size: cover; }
+.brewtoolsbg { background: url(../img/sub/sub_brewtoolsbg.jpg) no-repeat top; background-size: cover; }
+.lifestylebg { background: url(../img/sub/sub_lifestylebg.jpg) no-repeat center; background-size: cover; }
+.sub2_list { border-top: 1px solid #000; }
+.sub2_list ul>li { display: flex; }
+.sub2_left { width: 30%; text-align: right; padding: 100px 100px 0 0; white-space: nowrap; border-right: 1px solid #000; }
+.sub2_left div { font-size: 36px; }
+.sub2_left p { font-size: 24px;}
+.sub2_right { width: 70%; padding: 100px 140px 100px 100px; display: flex; align-items: center; border-bottom: 1px solid #000; }
+.sub2_last { border-bottom: 0px ; }
+.sub2_right>li { width: 27%; margin-right: 40px; }
+.sub2_right>li:last-child { width: 32px; height: 32px; cursor: pointer; transition: rotate 0.6s; }
+.sub2_right>li:last-child:hover { rotate: 180deg; }
+.sub2_right li:last-child img { width: 100%; }
+.sub2_goods { text-align: center; }
+.sub2_goods li {  cursor: pointer; }
+.sub2_goods li:first-child img { width: 100%; border: 1px solid rgba(0, 0, 0, 0.2); transition: all 0.3s; }
+.sub2_goods:hover li:first-child img { border: 1px solid #000000; }
+.sub2_goods:hover .sub2_text { color: #000; }
+.sub2_goods li:nth-child(2) { color: rgba(0, 0, 0, 0.4); font-size: 16px; margin: 0 auto 5px; padding-top: 25px; transition: all 0.3s; }
+.sub2_goods li:nth-child(3) {  color: rgba(0, 0, 0, 0.4); font-size: 12px; transition: all 0.3s; }
+
+
+
+/* tablet */
+@media screen and (max-width:1024px) {
+    
+    .main_circle li { width: 250px; height: 250px; margin-right: 60px; }
+    .main_circle li:hover .main_text { top: 50%;  }
+    .main_text { top: 30%; left: 50%; transform: translate(-50%,-50%); }
+
+
+    .sec01_text1 { font-size: 20px; }
+
+
+    #sec02 p:nth-child(1) { margin-top: 170%;  }
+    #sec02 p:nth-child(2) {  top: 16%; right: 40px; }
+    #sec02 p:nth-child(3) { top: 40%; right: 40px;  }
+    #sec02 p:nth-child(4) { bottom: -60%; left: 50%; transform: translateX(-50%); width: 300px; }
+    .sec02_text { margin-top: 360px; }
+
+    .logo_line p {width: 49.5%; }
+
+    #sec03 { margin-bottom: 1000px; }
+    .sec03_tit { font-size: 24px; }
+    .sec03_tit ul { font-size: 64px;}
+    .sec03_addr li {top: 50px; }
+
+
+    /* 서브페이지 tablet */
+    .sub1_top { margin-top: 200px; font-size: 20px; }
+    .sub1_bottom { display: block; margin-top: 0; text-align: center; }
+    .brand { width: 100%; font-size: 36px; padding: 100px 40px; border-right: 0px solid #000; border-bottom: 1px solid #000; }
+    .story { width: 100%; }
+    .story li { padding: 100px 40px; border-bottom: 1px solid #000; }
+
+    .sub2_left { padding: 80px 50px 0 0; }
+    .sub2_right { padding: 80px 40px 80px 40px; }
+    .sub2_right>li { width: 42%; margin-right: 20px; }
+    .sub2_goods li { opacity: 100%; filter:blur(0px); }
+    .sub2_delete { display: none; }
+
+}
+
+
+/* tablet air */
+@media screen and (max-width:820px) {
+    
+    .main_circle li { width: 200px; height: 200px; margin-right: 40px; }
+
+    .sec01_text1 { font-size: 16px; }
+    .sec01_text2 { font-size: 16px; }
+
+    .sec03_tit { font-size: 24px; }
+    .sec03_tit ul { font-size: 48px; }
+    .sec03_tit ul li { top: -20px; }
+
+
+}
+
+
+/* mobile */
+@media screen and (max-width: 767px) {
+
+    .main_circle li { width: 100px; height: 100px; margin-right: 20px; }
+    .main_text div:first-child { font-size: 8px; }
+    .main_text div:last-child { font-size: 14px; }
+
+    .sec01_text1 { font-size: 8px; margin-bottom: 30px; }
+    .sec01_text2 { font-size: 8px; }
+
+    #sec02 p:nth-child(1) { margin-top: 270%; width: 70%; }
+    #sec02 p:nth-child(2) { display: none; }
+    #sec02 p:nth-child(3) { top: 33%; right: 20px; width: 80%; }
+    #sec02 p:nth-child(4) { bottom: -80%; left: 50%; transform: translateX(-50%); width: 250px; }
+    #sec02 img { width: 100%; }
+    .sec02_text { margin-top: 240px; text-align: center; }
+    .sec02_text div:first-child { font-size: 28px; }
+    .sec02_text div:last-child { font-size: 16px; }
+
+    .logo_line p {width: 100%; }
+    .logo_line p:last-child { display: none; }
+
+    #sec03 { margin-bottom: 600px; }
+    .sec03_tit { display: block; font-size: 20px;  }
+    .sec03_tit ul { font-size: 32px; }
+    .sec03_tit ul li { top: 8px; left: 0; white-space: nowrap; }
+    .sec03_addr li { top: 180px; right: 10px; padding: 16px 20px; font-size: 16px; }
+    .sec03_content { margin-top: 240px; }
+    .sec03_content p {  width: 300px; }
+
+
+    /* 서브페이지 mobile */
+    .sub1_top { margin-top: 150px; font-size: 16px; }
+    .brand { font-size: 28px; padding: 75px 20px; }
+    .story li { padding: 75px 20px; }
+    .story li div { font-size: 20px; margin-bottom: 50px; line-height: 150%; }
+    .story li p { font-size: 16px; margin-bottom: 25px; }
+
+
+    .sub_tit {font-size: 36px; padding: 150px 0 20px 20px; }
+    .sub2_left { display: none; }
+    .sub2_right { width: 100%; padding: 40px 20px 40px 20px; }
+    .sub2_goods li:nth-child(2) { font-size: 10px; margin: 15px auto 5px; }
+    .sub2_goods li:nth-child(3) { font-size: 10px; }
+
+
+}
